@@ -1,4 +1,4 @@
-﻿SC2 Mod Instalador v1 — instala  mods stages de Soulcalibur III en  SoulCalibur II Recomp 
+﻿SC2 Mod Instalador v8 — instala el mod de SoulCalibur II Recomp sin PowerShell
 ==============================================================================
 
 UNA SOLA VEZ: crear el .exe
@@ -9,9 +9,10 @@ UNA SOLA VEZ: crear el .exe
 
 CADA VEZ QUE LLEGA UNA MEJORA
   1. Guarda el zip que te mando (escenarios_vNN.zip, soki_vNNN.zip, soki_exe_vNN_1.1.0.zip) en tu carpeta de zips.
-  2. Abre "SC2 Mod Instalador.exe".
-  3. Ya viene marcado lo más nuevo de cada tipo que aún no está instalado. Aprieta "Instalar lo marcado".
-  El .exe NO hay que rehacerlo: lee los zips nuevos solo.
+  2. Abre "SC2 Mod Instalador.exe": la pestaña Inicio muestra qué tienes y qué hay nuevo.
+  3. Aprieta "Instalar todo lo nuevo" (o el botón de una sola parte). Las carpetas están en la pestaña Ajustes.
+  El .exe NO hay que rehacerlo: lee los zips nuevos solo. Con el programa abierto, un zip nuevo en tu carpeta
+  aparece solo en unos segundos (o aprieta "Buscar nuevos").
 
 QUÉ HACE
   - Reconoce cada zip por lo que trae (exe del mod / Soki / escenarios) y su versión por el nombre.
@@ -22,6 +23,24 @@ QUÉ HACE
   - La música de los escenarios sale de TU carpeta de SoulCalibur III (casilla de arriba). No trae archivos de SC3.
   - Botón "Quitar...": quitar escenarios, quitar Soki o volver al exe original.
   - Recuerda las carpetas y lo instalado en  %APPDATA%\SC2 Mod Instalador\
+
+JUKEBOX (pestaña "Jukebox"; necesita el exe v94 o más nuevo)
+  1. En Ajustes (o el botón "Carpetas…"): tu ISO de SoulCalibur II (o la carpeta del disco), tu carpeta de
+     SoulCalibur III y tu carpeta de música propia (ahí pones los .wav que quieras).
+  2. Marca un escenario a la izquierda (Ctrl+clic para varios). Doble clic en uno de SC2 para ponerle su nombre
+     ("▶ La del escenario" toca su música para que lo reconozcas).
+  3. Elige una canción a la derecha: doble clic o "Escuchar" para oírla. Arriba puedes buscar por nombre o
+     ver solo SC2, SC3 o las tuyas. De SC2 y SC3 salen solo las canciones de escenarios.
+  4. "Usar en el escenario": se guarda solo. "Volver a la original" le devuelve su música.
+  Las de SC2 se tocan directo de tu disco; las de SC3 y tus .wav van a guest\jukebox\jukebox.afs
+  (los .wav se convierten a ADX, el formato del juego; la primera vez tarda unos segundos).
+
+ACTUALIZACIONES DEL INSTALADOR (desde GitHub)
+  Al abrirse, el instalador pregunta a GitHub (Releases de KyriosZephyros/sc2_mod_instalador_v1) si hay una versión
+  nueva. Si la hay, sale arriba una franja amarilla: "Actualizar ahora" baja la nueva, reemplaza el programa y lo
+  vuelve a abrir. También: Ajustes -> "Buscar actualización del instalador".
+  Para publicar una versión nueva (tú): sube el número de VERSION en instalador_mods.pyw y haz doble clic en
+  publicar.bat (crea el .exe, lo sube a GitHub con git y crea el Release con gh).
 
 SI ALGO FALLA
   El registro (abajo, en negro) muestra el error en rojo. Mándame una captura.

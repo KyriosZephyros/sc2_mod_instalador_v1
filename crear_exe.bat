@@ -15,4 +15,4 @@ if exist "dist\SC2 Mod Instalador.exe" (
 ) else (
   echo No se pudo crear el exe: manda una captura de esta ventana.
 )
-pause
+if not "%1"=="nopausa" pause
